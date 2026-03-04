@@ -1,0 +1,16 @@
+﻿src/modules/auth/application/auth.service.ts(116,51): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(payload: string, options?: Omit<JwtSignOptions, keyof SignOptions> | undefined): Promise<string>', gave the following error.
+    Argument of type '{ sub: string; email: string; role: string; }' is not assignable to parameter of type 'string'.
+  Overload 2 of 3, '(payload: Buffer<ArrayBufferLike>, options?: JwtSignOptions | undefined): Promise<string>', gave the following error.
+    Argument of type '{ sub: string; email: string; role: string; }' is not assignable to parameter of type 'Buffer<ArrayBufferLike>'.
+      Type '{ sub: string; email: string; role: string; }' is missing the following properties from type 'Buffer<ArrayBufferLike>': slice, subarray, write, toJSON, and 97 more.
+  Overload 3 of 3, '(payload: { sub: string; email: string; role: string; }, options?: JwtSignOptions | undefined): Promise<string>', gave the following error.
+    Type 'string' is not assignable to type 'number | StringValue | undefined'.
+src/modules/auth/application/auth.service.ts(122,52): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(payload: string, options?: Omit<JwtSignOptions, keyof SignOptions> | undefined): Promise<string>', gave the following error.
+    Argument of type '{ sub: string; email: string; role: string; }' is not assignable to parameter of type 'string'.
+  Overload 2 of 3, '(payload: Buffer<ArrayBufferLike>, options?: JwtSignOptions | undefined): Promise<string>', gave the following error.
+    Argument of type '{ sub: string; email: string; role: string; }' is not assignable to parameter of type 'Buffer<ArrayBufferLike>'.
+      Type '{ sub: string; email: string; role: string; }' is missing the following properties from type 'Buffer<ArrayBufferLike>': slice, subarray, write, toJSON, and 97 more.
+  Overload 3 of 3, '(payload: { sub: string; email: string; role: string; }, options?: JwtSignOptions | undefined): Promise<string>', gave the following error.
+    Type 'string' is not assignable to type 'number | StringValue | undefined'.
