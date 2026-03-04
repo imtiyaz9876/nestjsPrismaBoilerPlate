@@ -66,6 +66,7 @@ export class AuthService {
         }
 
         const tokens = await this.generateTokens(user.id, user.email, user.role);
+        console.log(token)
 
         await this.auditRepository.create({
             userId: user.id,
